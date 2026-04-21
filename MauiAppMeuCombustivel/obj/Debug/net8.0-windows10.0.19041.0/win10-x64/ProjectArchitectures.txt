@@ -1,0 +1,1 @@
+C:\VsDev\MauiAppMeuCombustivel\MauiAppMeuCombustivel\MauiAppMeuCombustivel.csproj;x64
